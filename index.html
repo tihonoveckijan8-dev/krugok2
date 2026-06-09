@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кружок программирования — ЭкоЦентр «Росток»</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Playfair+Display:wght@600;700;800&family=Fira+Code:wght@400;500&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="#" class="logo" id="logoLink">
+                <div class="logo-icon"><span class="material-symbols-outlined">eco</span></div>
+                <div class="logo-text">КодЭко<span>ЭкоЦентр «Росток»</span></div>
+            </a>
+            <ul class="nav-tabs desktop-nav" id="desktopNav">
+                <li><button class="nav-tab active" data-tab="home"><span class="material-symbols-outlined">home</span> Главная</button></li>
+                <li><button class="nav-tab" data-tab="history"><span class="material-symbols-outlined">history</span> История</button></li>
+                <li><button class="nav-tab" data-tab="teacher"><span class="material-symbols-outlined">person</span> Преподаватель</button></li>
+                <li><button class="nav-tab" data-tab="gallery"><span class="material-symbols-outlined">collections</span> Фотогалерея</button></li>
+                <li><button class="nav-tab" data-tab="works"><span class="material-symbols-outlined">star</span> Наши работы</button></li>
+                <li><button class="nav-tab" data-tab="program"><span class="material-symbols-outlined">menu_book</span> Что изучаем</button></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Меню">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </div>
+    </header>
+
+    <div class="mobile-overlay" id="mobileOverlay">
+        <div class="mobile-menu-container" id="mobileMenuContainer"></div>
+    </div>
+
+    <main class="main" id="mainContent">
+        <div class="tab-content active" id="tab-home">
+            <div class="section-hero">
+                <div>
+                    <span class="hero-badge"><span class="material-symbols-outlined">park</span> Экологический центр «Росток»</span>
+                    <h1 class="hero-title">Кружок <span class="accent">программирования</span> для юных исследователей</h1>
+                    <p class="hero-subtitle">Мы учим детей от 8 до 16 лет создавать технологии будущего, вдохновляясь природой. Python, веб-разработка, робототехника и цифровая экология — всё в одном месте.</p>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-blob"></div>
+                    <div class="hero-card">
+                        <div class="code-block">
+                            <span class="keyword">def</span> <span class="func">посади_дерево</span>(<span class="string">название</span>):<br>
+                            &nbsp;&nbsp;<span class="keyword">print</span>(<span class="string">f"🌳 {название} растёт!"</span>)<br>
+                            <span class="keyword">for</span> i <span class="keyword">in</span> <span class="string">range</span>(<span class="string">3</span>):<br>
+                            &nbsp;&nbsp;посади_дерево(<span class="string">"Дуб"</span>)
+                        </div>
+                        <p style="text-align:center;margin-top:1rem;font-size:clamp(0.75rem,2vw,0.85rem);color:var(--text-muted);">Пример кода, который пишут наши ребята</p>
+                    </div>
+                </div>
+            </div>
+            <div class="cards-grid" style="margin-top:3rem;">
+                <div class="card"><span class="material-symbols-outlined card-icon">code_blocks</span><h3>Реальное программирование</h3><p>Python, HTML/CSS, JavaScript, Scratch — от основ до создания собственных проектов и игр.</p></div>
+                <div class="card"><span class="material-symbols-outlined card-icon">nature_people</span><h3>Эко-уклон</h3><p>Все проекты связаны с экологией: мониторинг воздуха, симуляции экосистем, умные теплицы.</p></div>
+                <div class="card"><span class="material-symbols-outlined card-icon">diversity_3</span><h3>Команда и поддержка</h3><p>Занятия в малых группах до 10 человек. Каждый ребёнок получает внимание и заботу наставника.</p></div>
+            </div>
+        </div>
+
+        <div class="tab-content" id="tab-history">
+            <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,5vw,2.2rem);font-weight:700;margin-bottom:0.5rem;display:flex;align-items:center;gap:8px;"><span class="material-symbols-outlined" style="font-size:2rem;">history</span> История кружка</h2>
+            <p style="color:var(--text-muted);margin-bottom:1rem;">Как всё начиналось и к чему мы пришли.</p>
+            <div class="timeline">
+                <div class="timeline-item"><div class="timeline-year"><span class="material-symbols-outlined" style="font-size:1.2rem;">calendar_today</span> 2019</div><p><strong>Основание.</strong> Кружок открылся при экологическом центре «Росток» с тремя энтузиастами и пятью учениками.</p></div>
+                <div class="timeline-item"><div class="timeline-year"><span class="material-symbols-outlined" style="font-size:1.2rem;">calendar_today</span> 2020</div><p><strong>Первый онлайн-проект.</strong> Сайт-определитель растений региона, гибридный формат обучения.</p></div>
+                <div class="timeline-item"><div class="timeline-year"><span class="material-symbols-outlined" style="font-size:1.2rem;">calendar_today</span> 2021</div><p><strong>Робототехника.</strong> Arduino-проекты: автополив, датчики влажности.</p></div>
+                <div class="timeline-item"><div class="timeline-year"><span class="material-symbols-outlined" style="font-size:1.2rem;">calendar_today</span> 2022</div><p><strong>Хакатон.</strong> 1-е место в городском конкурсе «Зелёный код».</p></div>
+                <div class="timeline-item"><div class="timeline-year"><span class="material-symbols-outlined" style="font-size:1.2rem;">calendar_today</span> 2024</div><p><strong>Сегодня.</strong> 50+ учеников, три преподавателя, партнёрства с IT-компаниями.</p></div>
+            </div>
+        </div>
+
+        <div class="tab-content" id="tab-teacher">
+            <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,5vw,2.2rem);font-weight:700;margin-bottom:1rem;display:flex;align-items:center;gap:8px;"><span class="material-symbols-outlined" style="font-size:2rem;">person</span> Преподаватель</h2>
+            <div class="teacher-profile">
+                <div class="teacher-avatar-wrapper">
+                    <img class="teacher-avatar-img" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='100' fill='%23E8F5E1'/%3E%3Ccircle cx='100' cy='75' r='35' fill='%23A5D6A7'/%3E%3Ccircle cx='100' cy='75' r='28' fill='%23C8E6C9'/%3E%3Cellipse cx='100' cy='180' rx='60' ry='45' fill='%2381C784'/%3E%3Crect x='70' y='110' width='60' height='70' rx='20' fill='%2381C784'/%3E%3Ccircle cx='85' cy='68' r='4' fill='%232E7D32'/%3E%3Ccircle cx='115' cy='68' r='4' fill='%232E7D32'/%3E%3Cpath d='M90 85 Q100 95 110 85' stroke='%232E7D32' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3Crect x='80' y='120' width='40' height='50' rx='15' fill='%23A5D6A7'/%3E%3C/svg%3E" alt="Преподаватель Алексей Дмитриевич">
+                </div>
+                <div class="teacher-info">
+                    <h2>Алексей Дмитриевич Светлов <span class="material-symbols-outlined" style="color:#f4b400;">verified</span></h2>
+                    <div class="badge-row">
+                        <span class="badge"><span class="material-symbols-outlined">code</span> 12 лет в IT</span>
+                        <span class="badge"><span class="material-symbols-outlined">school</span> МГУ, ВМК</span>
+                        <span class="badge"><span class="material-symbols-outlined">eco</span> Эко-активист</span>
+                        <span class="badge"><span class="material-symbols-outlined">child_care</span> Педагог с 2019 г.</span>
+                    </div>
+                    <p style="color:var(--text-muted);line-height:1.7;font-size:clamp(0.85rem,2vw,1rem);">Алексей Дмитриевич — бывший ведущий разработчик в технологических компаниях, решивший посвятить себя обучению детей. Автор методики «Код как экосистема», которая объединяет программирование и бережное отношение к природе. Верит, что каждый ребёнок способен создать технологию, меняющую мир к лучшему.</p>
+                    <div class="teacher-contacts">
+                        <span><span class="material-symbols-outlined">mail</span> a.svetlov@eco-code.ru</span>
+                        <span><span class="material-symbols-outlined">call</span> +7 (999) 123-45-67</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-content" id="tab-gallery">
+            <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,5vw,2.2rem);font-weight:700;margin-bottom:0.5rem;display:flex;align-items:center;gap:8px;"><span class="material-symbols-outlined" style="font-size:2rem;">collections</span> Фотогалерея</h2>
+            <p style="color:var(--text-muted);">Яркие моменты наших занятий и проектов. Нажмите на фото для увеличения.</p>
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openLightbox('💻', 'Python-практикум')" style="background:linear-gradient(135deg,#e8f5e1,#c8e6b4);"><span>Python-практикум</span>💻</div>
+                <div class="gallery-item" onclick="openLightbox('🤖', 'Сборка робота')" style="background:linear-gradient(135deg,#fef9ed,#fce4b8);"><span>Робототехника</span>🤖</div>
+                <div class="gallery-item" onclick="openLightbox('🌿', 'Экскурсия')" style="background:linear-gradient(135deg,#e6f7f5,#bfe8e2);"><span>Эко-прогулка</span>🌿</div>
+                <div class="gallery-item" onclick="openLightbox('🎮', 'Гейм-джем')" style="background:linear-gradient(135deg,#f5e8f5,#e0c8e0);"><span>Гейм-джем</span>🎮</div>
+                <div class="gallery-item" onclick="openLightbox('🏆', 'Хакатон 2024')" style="background:linear-gradient(135deg,#fff5e6,#ffe4c4);"><span>Хакатон</span>🏆</div>
+                <div class="gallery-item" onclick="openLightbox('🔬', 'Лаборатория')" style="background:linear-gradient(135deg,#e8f0fa,#c8d8f0);"><span>Лаборатория</span>🔬</div>
+            </div>
+        </div>
+
+        <div class="tab-content" id="tab-works">
+            <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,5vw,2.2rem);font-weight:700;margin-bottom:0.5rem;display:flex;align-items:center;gap:8px;"><span class="material-symbols-outlined" style="font-size:2rem;">star</span> Наши работы</h2>
+            <p style="color:var(--text-muted);">Проекты, созданные учениками кружка.</p>
+            <div class="works-list">
+                <div class="work-card"><div class="work-title"><span class="material-symbols-outlined">device_thermostat</span> Эко-Монитор</div><p style="font-size:clamp(0.8rem,2vw,0.9rem);color:var(--text-muted);">Веб-приложение для отслеживания качества воздуха.</p><div class="work-meta"><span>👤 Дима К., 14 лет</span><span>🛠️ Python, Flask, Arduino</span></div></div>
+                <div class="work-card"><div class="work-title"><span class="material-symbols-outlined">local_florist</span> Цифровой гербарий</div><p style="font-size:clamp(0.8rem,2vw,0.9rem);color:var(--text-muted);">Сайт-каталог растений с фотографиями и картой.</p><div class="work-meta"><span>👤 Аня С., 13 лет</span><span>🛠️ HTML, CSS, JS</span></div></div>
+                <div class="work-card"><div class="work-title"><span class="material-symbols-outlined">recycling</span> Сортировщик-бот</div><p style="font-size:clamp(0.8rem,2vw,0.9rem);color:var(--text-muted);">Telegram-бот для распознавания мусора по фото.</p><div class="work-meta"><span>👤 Команда 4 чел.</span><span>🛠️ Python, AI</span></div></div>
+                <div class="work-card"><div class="work-title"><span class="material-symbols-outlined">forest</span> Лесной симулятор</div><p style="font-size:clamp(0.8rem,2vw,0.9rem);color:var(--text-muted);">Игра-песочница с пищевыми цепочками и погодой.</p><div class="work-meta"><span>👤 Саша М., 15 лет</span><span>🛠️ JavaScript, Canvas</span></div></div>
+            </div>
+        </div>
+
+        <div class="tab-content" id="tab-program">
+            <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,5vw,2.2rem);font-weight:700;margin-bottom:0.5rem;display:flex;align-items:center;gap:8px;"><span class="material-symbols-outlined" style="font-size:2rem;">menu_book</span> Что изучают ребята</h2>
+            <p style="color:var(--text-muted);">Программа рассчитана на 3 уровня сложности.</p>
+            <div class="program-timeline">
+                <div class="program-item"><div class="program-num">01</div><div><strong>Основы алгоритмов</strong> — Scratch, блочное программирование, первые игры.</div></div>
+                <div class="program-item"><div class="program-num">02</div><div><strong>Python с нуля</strong> — переменные, циклы, функции, консольные проекты.</div></div>
+                <div class="program-item"><div class="program-num">03</div><div><strong>Веб-разработка</strong> — HTML, CSS, JavaScript, экологические сайты.</div></div>
+                <div class="program-item"><div class="program-num">04</div><div><strong>Робототехника и IoT</strong> — Arduino, датчики, умная теплица.</div></div>
+                <div class="program-item"><div class="program-num">05</div><div><strong>Проектная работа</strong> — хакатоны, защита собственных идей.</div></div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <span class="material-symbols-outlined" style="font-size:1.2rem;">copyright</span> 2024 Кружок программирования «КодЭко» при ЭкоЦентре «Росток». Сделано с <span style="color:#4a8c3f;">💚</span> и чистым кодом.
+    </footer>
+
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" onclick="closeLightbox()"><span class="material-symbols-outlined">close</span></button>
+        <div class="lightbox-content" id="lightboxContent"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
